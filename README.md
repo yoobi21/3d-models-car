@@ -3,3 +3,6 @@ yes i took it and i will give credits to them, because this is for my school pro
 * toyota calya 3d model : https://skfb.ly/pDWE9
 * honda nsx-r 3d model  : https://skfb.ly/pyY6E
 * Honda prelude 3d model: https://skfb.ly/oPpnv
+* motor:    https://skfb.ly/pLyVT
+* beat:    https://mail.rigmodels.com/model.php?view=Honda_Beat-3d-model__66ad2b3acd0b4b19ba6e53e8549cad39
+  
